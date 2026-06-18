@@ -1,0 +1,315 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>Crochet Projects | Sara Derbas</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+
+		<style>
+			.project-hero {
+				background: linear-gradient(135deg, #f3ecff 0%, #e7dbff 50%, #faf7ff 100%);
+				padding: 4.5em 3em;
+				border-radius: 25px;
+				text-align: center;
+				margin-bottom: 4em;
+			}
+
+			.project-hero h1 {
+				margin-bottom: 0.6em;
+			}
+
+			.project-hero p {
+				max-width: 900px;
+				margin: 0 auto;
+			}
+
+			.highlight-grid {
+				display: grid;
+				grid-template-columns: repeat(4, 1fr);
+				gap: 1.5em;
+				margin-bottom: 4em;
+			}
+
+			.highlight-card {
+				background: #f8f4ff;
+				border: 1px solid #e2d6ff;
+				border-radius: 16px;
+				padding: 1.5em;
+				min-height: 160px;
+				box-shadow: 0 8px 22px rgba(0,0,0,0.04);
+			}
+
+			.project-row {
+				display: grid;
+				grid-template-columns: 1fr 1fr;
+				gap: 3em;
+				align-items: center;
+				margin: 4em 0;
+				background: #fbf8ff;
+				border: 1px solid #e2d6ff;
+				border-radius: 20px;
+				padding: 2em;
+			}
+
+			.project-row.reverse .project-image {
+				order: 2;
+			}
+
+			.project-row.reverse .project-text {
+				order: 1;
+			}
+
+			.project-image img {
+				width: 100%;
+				border-radius: 14px;
+				box-shadow: 0 8px 22px rgba(0,0,0,0.08);
+			}
+
+			.tech-box {
+				background: #fbf8ff;
+				border: 1px solid #e2d6ff;
+				border-radius: 18px;
+				padding: 2em;
+				margin-top: 4em;
+			}
+
+			.tech-box ul {
+				columns: 2;
+			}
+
+			@media screen and (max-width: 980px) {
+				.highlight-grid {
+					grid-template-columns: repeat(2, 1fr);
+				}
+
+				.project-row,
+				.project-row.reverse {
+					grid-template-columns: 1fr;
+				}
+
+				.project-row.reverse .project-image,
+				.project-row.reverse .project-text {
+					order: initial;
+				}
+			}
+
+			@keyframes softFadeUp {
+				from {
+					opacity: 0;
+					transform: translateY(25px);
+				}
+				to {
+					opacity: 1;
+					transform: translateY(0);
+				}
+			}
+
+			.project-hero,
+			.about-hero,
+			.project-card,
+			.project-row,
+			.highlight-card,
+			.skill-card,
+			.about-card {
+				animation: softFadeUp 0.8s ease both;
+			}
+
+			.project-card:hover,
+			.skill-card:hover,
+			.highlight-card:hover,
+			.about-card:hover {
+				transform: translateY(-6px);
+				box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+				transition: all 0.3s ease;
+			}
+		</style>
+	</head>
+
+	<body class="is-preload">
+		<div id="wrapper">
+
+			<header id="header">
+				<div class="inner">
+					<a href="index.html" class="logo">
+						<span class="symbol"><img src="images/logo.svg" alt="" /></span>
+						<span class="title">Portfolio • Sara Derbas</span>
+					</a>
+
+					<nav>
+						<ul>
+							<li><a href="#menu">Menu</a></li>
+						</ul>
+					</nav>
+				</div>
+			</header>
+
+			<nav id="menu">
+				<h2>Menu</h2>
+				<ul>
+					<li><a href="index.html">Home</a></li>
+					<li><a href="production-line.html">Production Line</a></li>
+					<li><a href="game-project.html">Game Project</a></li>
+					<li><a href="crochet-project.html">Crochet Project</a></li>
+					<li><a href="about.html">About Me</a></li>
+				</ul>
+			</nav>
+
+			<div id="main">
+				<div class="inner">
+
+					<section class="project-hero">
+						<h1>Crochet Projects</h1>
+						<p>
+							A collection of handmade crochet creations including clothing, accessories,
+							amigurumi, and decorative pieces. These projects showcase creativity,
+							pattern design, craftsmanship, and attention to detail.
+						</p>
+					</section>
+
+					<section>
+						<h2>Project Highlights</h2>
+
+						<div class="highlight-grid">
+							<div class="highlight-card">
+								<h3>Projects</h3>
+								<p>Wearables, accessories, amigurumi, and decorative crochet pieces.</p>
+							</div>
+
+							<div class="highlight-card">
+								<h3>Skills</h3>
+								<p>Pattern reading, shaping, color changes, assembly, and detailing.</p>
+							</div>
+
+							<div class="highlight-card">
+								<h3>Materials</h3>
+								<p>Cotton yarn, acrylic yarn, safety eyes, trims, and small accessories.</p>
+							</div>
+
+							<div class="highlight-card">
+								<h3>Focus</h3>
+								<p>Creativity, patience, craftsmanship, and handmade design.</p>
+							</div>
+						</div>
+					</section>
+
+					<section class="project-row">
+						<div class="project-image">
+							<img src="images/cherry-top.png" alt="Cherry Crochet Top" />
+						</div>
+
+						<div class="project-text">
+							<h2>Cherry Crochet Top</h2>
+							<p>
+								A handmade crochet top featuring cherry details and contrasting red trim.
+								This project focused on wearable garment construction and decorative appliqué work.
+							</p>
+						</div>
+					</section>
+
+					<section class="project-row reverse">
+						<div class="project-image">
+							<img src="images/jellyfish.png" alt="Crochet Jellyfish Ornaments" />
+						</div>
+
+						<div class="project-text">
+							<h2>Jellyfish Ornaments</h2>
+							<p>
+								A pair of hanging jellyfish ornaments created using pastel yarn colors
+								and curled tentacles. This project explored shaping and decorative crochet techniques.
+							</p>
+						</div>
+					</section>
+
+					<section class="project-row">
+						<div class="project-image">
+							<img src="images/doll.png" alt="Crochet Doll" />
+						</div>
+
+						<div class="project-text">
+							<h2>Amigurumi Doll</h2>
+							<p>
+								A handmade crochet doll created using amigurumi techniques.
+								This project required detailed shaping, assembly, color changes, and facial details.
+							</p>
+						</div>
+					</section>
+
+					<section class="project-row reverse">
+						<div class="project-image">
+							<img src="images/sprout.png" alt="Sprout Headphone Accessory" />
+						</div>
+
+						<div class="project-text">
+							<h2>Sprout Headphone Accessory</h2>
+							<p>
+								A small crochet sprout designed as a decorative accessory for headphones.
+								This simple project focused on clean shaping, neat stitching, and playful design.
+							</p>
+						</div>
+					</section>
+
+					<section class="project-row">
+						<div class="project-image">
+							<img src="images/captain-america.png" alt="Captain America Keychain" />
+						</div>
+
+						<div class="project-text">
+							<h2>Captain America Keychain</h2>
+							<p>
+								A crochet keychain inspired by a superhero shield design.
+								This project focused on circular construction, color changes, and small-scale detailing.
+							</p>
+						</div>
+					</section>
+
+					<section class="tech-box">
+						<h2>Techniques Used</h2>
+						<ul>
+							<li>Amigurumi</li>
+							<li>Pattern Reading</li>
+							<li>Color Changes</li>
+							<li>Appliqué Work</li>
+							<li>Garment Construction</li>
+							<li>Accessory Design</li>
+							<li>Shaping and Assembly</li>
+							<li>Decorative Stitching</li>
+						</ul>
+					</section>
+
+					<section class="tech-box">
+						<h2>What I Learned</h2>
+						<p>
+							Through these projects, I developed patience, attention to detail,
+							and problem-solving skills while working through patterns and creating custom designs.
+						</p>
+
+						<p>
+							Crochet also strengthened my creativity by allowing me to transform ideas
+							into physical projects while improving consistency, precision, and craftsmanship.
+						</p>
+					</section>
+
+				</div>
+			</div>
+
+			<footer id="footer">
+				<div class="inner">
+					<ul class="copyright">
+						<li>&copy; Sara Derbas. All rights reserved.</li>
+						<li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+					</ul>
+				</div>
+			</footer>
+
+		</div>
+
+		<script src="assets/js/jquery.min.js"></script>
+		<script src="assets/js/browser.min.js"></script>
+		<script src="assets/js/breakpoints.min.js"></script>
+		<script src="assets/js/util.js"></script>
+		<script src="assets/js/main.js"></script>
+
+	</body>
+</html>

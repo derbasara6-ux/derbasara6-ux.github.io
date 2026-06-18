@@ -1,0 +1,219 @@
+<html>
+	<head>
+		<title>About Me | Sara Derbas</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+
+		<style>
+			.about-hero {
+				background: linear-gradient(135deg, #fdecef 0%, #f3e8ff 50%, #e9faf5 100%);
+				padding: 4.5em 3em;
+				border-radius: 25px;
+				text-align: center;
+				margin-bottom: 4em;
+			}
+
+			.about-hero h1 {
+				margin-bottom: 0.6em;
+			}
+
+			.about-hero p {
+				max-width: 850px;
+				margin: 0 auto;
+			}
+
+			.about-card {
+				background: #fff8fb;
+				border: 1px solid #f3c8d8;
+				border-radius: 20px;
+				padding: 2.2em;
+				margin: 3em 0;
+				box-shadow: 0 8px 22px rgba(0,0,0,0.04);
+			}
+
+			.about-grid {
+				display: grid;
+				grid-template-columns: repeat(4, 1fr);
+				gap: 1.5em;
+				margin-top: 2em;
+			}
+
+			.skill-card {
+				border-radius: 16px;
+				padding: 1.5em;
+				min-height: 170px;
+				box-shadow: 0 8px 22px rgba(0,0,0,0.04);
+			}
+
+			.pink { background: #fff4f8; border: 1px solid #f3c8d8; }
+			.mint { background: #f0fffb; border: 1px solid #bfe9dc; }
+			.lavender { background: #f7f2ff; border: 1px solid #dccbf5; }
+			.peach { background: #fff8ee; border: 1px solid #f4d7c8; }
+
+			@media screen and (max-width: 980px) {
+				.about-grid {
+					grid-template-columns: repeat(2, 1fr);
+				}
+			}
+
+			@keyframes softFadeUp {
+				from {
+					opacity: 0;
+					transform: translateY(25px);
+				}
+				to {
+					opacity: 1;
+					transform: translateY(0);
+				}
+			}
+
+			.project-hero,
+			.about-hero,
+			.project-card,
+			.project-row,
+			.highlight-card,
+			.skill-card,
+			.about-card {
+				animation: softFadeUp 0.8s ease both;
+			}
+
+			.project-card:hover,
+			.skill-card:hover,
+			.highlight-card:hover,
+			.about-card:hover {
+				transform: translateY(-6px);
+				box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+				transition: all 0.3s ease;
+			}
+		</style>
+	</head>
+
+	<body class="is-preload">
+		<div id="wrapper">
+
+			<header id="header">
+				<div class="inner">
+					<a href="index.html" class="logo">
+						<span class="symbol"><img src="images/logo.svg" alt="" /></span>
+						<span class="title">Portfolio • Sara Derbas</span>
+					</a>
+
+					<nav>
+						<ul>
+							<li><a href="#menu">Menu</a></li>
+						</ul>
+					</nav>
+				</div>
+			</header>
+
+			<nav id="menu">
+				<h2>Menu</h2>
+				<ul>
+					<li><a href="index.html">Home</a></li>
+					<li><a href="production-line.html">Production Line</a></li>
+					<li><a href="game-project.html">Game Project</a></li>
+					<li><a href="crochet-project.html">Crochet Project</a></li>
+					<li><a href="about.html">About Me</a></li>
+				</ul>
+			</nav>
+
+			<div id="main">
+				<div class="inner">
+
+					<section class="about-hero">
+						<h1>About Me</h1>
+						<p>
+							I am Sara Derbas, a student interested in programming, dashboards, simulation systems, web design, and creative projects.
+						</p>
+					</section>
+
+					<section class="about-card">
+						<h2>A Little About Me</h2>
+						<p>
+							I enjoy learning through hands-on projects and experimenting with different technologies.
+							My work ranges from Python games and manufacturing simulations to dashboards, web pages,
+							and crochet creations.
+						</p>
+
+						<p>
+							Whether I am debugging code, designing an interface, or working on a creative project, 
+							I like building things that are both functional and visually thoughtful.
+						</p>
+					</section>
+
+					<section>
+						<h2>What I Enjoy Working On</h2>
+
+						<div class="about-grid">
+							<div class="skill-card pink">
+								<h3>Python</h3>
+								<p>Games, simulations, automation scripts, and interactive applications.</p>
+							</div>
+
+							<div class="skill-card mint">
+								<h3>Dashboards</h3>
+								<p>Data visualization, monitoring systems, and user-friendly interfaces.</p>
+							</div>
+
+							<div class="skill-card lavender">
+								<h3>Web Design</h3>
+								<p>Clean, responsive websites with a focus on user experience and aesthetics.</p>
+							</div>
+
+							<div class="skill-card peach">
+								<h3>Creative Work</h3>
+								<p>Handmade accessories and home decor with a focus on creativity and craftsmanship.</p>
+							</div>
+						</div>
+					</section>
+
+					<section class="about-card">
+						<h2>Current Focus</h2>
+						<p>
+							I am currently focusing on improving my skills in Python programming and web design, while also exploring new techniques in data visualization and user experience.
+						</p>
+					</section>
+				</div>
+			</div>
+			
+			<footer id="footer">
+				<div class="inner">
+					<section>
+						<h2>Get in touch</h2>
+						<p>Email:derbasara6@gmail.com</p>
+					</section>
+
+					<section>
+						<h2>Follow</h2>
+						<ul class="icons">
+							<li>
+								<a href="https://github.com/derbasara6" target="_blank" class="icon brands style2 fa-github">
+									<span class="label">GitHub</span>
+								</a>
+							</li>
+							<li>
+								<a href="mailto:derbasara6@gmail.com" class="icon solid style2 fa-envelope">
+									<span class="label">Email</span>
+								</a>
+							</li>
+						</ul>
+					</section>
+
+					<ul class="copyright">
+						<li>&copy; Sara Derbas. All rights reserved.</li>
+						<li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+					</ul>
+				</div>
+			</footer>
+		</div>
+
+		<script src="assets/js/jquery.min.js"></script>
+		<script src="assets/js/browser.min.js"></script>
+		<script src="assets/js/breakpoints.min.js"></script>
+		<script src="assets/js/util.js"></script>
+		<script src="assets/js/main.js"></script>
+
+	</body>
+</html>

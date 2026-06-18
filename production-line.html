@@ -1,0 +1,285 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>Eyeglasses Production Line | Sara Derbas</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+
+		<style>
+			.project-hero {
+				background: linear-gradient(135deg, #fdecef 0%, #f7e6ff 50%, #fff5f8 100%);
+				padding: 4.5em 3em;
+				border-radius: 25px;
+				text-align: center;
+				margin-bottom: 4em;
+			}
+
+			.project-hero h1 {
+				margin-bottom: 0.6em;
+			}
+
+			.project-hero p {
+				max-width: 900px;
+				margin: 0 auto;
+			}
+
+			.highlight-grid {
+				display: grid;
+				grid-template-columns: repeat(4, 1fr);
+				gap: 1.5em;
+				margin-bottom: 4em;
+			}
+
+			.highlight-card {
+				background: #fff6f9;
+				border: 1px solid #f3c8d8;
+				border-radius: 16px;
+				padding: 1.5em;
+				min-height: 160px;
+				box-shadow: 0 8px 22px rgba(0,0,0,0.04);
+			}
+
+			.project-row {
+				display: grid;
+				grid-template-columns: 1fr 1fr;
+				gap: 3em;
+				align-items: center;
+				margin: 4em 0;
+				background: #fff8fa;
+				border: 1px solid #f3c8d8;
+				border-radius: 20px;
+				padding: 2em;
+			}
+
+			.project-row.reverse .project-image {
+				order: 2;
+			}
+
+			.project-row.reverse .project-text {
+				order: 1;
+			}
+
+			.project-image img {
+				width: 100%;
+				border-radius: 14px;
+				box-shadow: 0 8px 22px rgba(0,0,0,0.08);
+			}
+
+			.tech-box {
+				background: #fff6f9;
+				border: 1px solid #f3c8d8;
+				border-radius: 18px;
+				padding: 2em;
+				margin-top: 4em;
+			}
+
+			.tech-box ul {
+				columns: 2;
+			}
+
+			@media screen and (max-width: 980px) {
+				.highlight-grid {
+					grid-template-columns: repeat(2, 1fr);
+				}
+
+				.project-row,
+				.project-row.reverse {
+					grid-template-columns: 1fr;
+				}
+
+				.project-row.reverse .project-image,
+				.project-row.reverse .project-text {
+					order: initial;
+				}
+			}
+
+			@keyframes softFadeUp {
+				from {
+					opacity: 0;
+					transform: translateY(25px);
+				}
+				to {
+					opacity: 1;
+					transform: translateY(0);
+				}
+			}
+
+			.project-hero,
+			.about-hero,
+			.project-card,
+			.project-row,
+			.highlight-card,
+			.skill-card,
+			.about-card {
+				animation: softFadeUp 0.8s ease both;
+			}
+
+			.project-card:hover,
+			.skill-card:hover,
+			.highlight-card:hover,
+			.about-card:hover {
+				transform: translateY(-6px);
+				box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+				transition: all 0.3s ease;
+			}
+		</style>
+	</head>
+
+	<body class="is-preload">
+		<div id="wrapper">
+
+			<header id="header">
+				<div class="inner">
+					<a href="index.html" class="logo">
+						<span class="symbol"><img src="images/logo.svg" alt="" /></span>
+						<span class="title">Portfolio • Sara Derbas</span>
+					</a>
+
+					<nav>
+						<ul>
+							<li><a href="#menu">Menu</a></li>
+						</ul>
+					</nav>
+				</div>
+			</header>
+
+			<nav id="menu">
+				<h2>Menu</h2>
+				<ul>
+					<li><a href="index.html">Home</a></li>
+					<li><a href="production-line.html">Production Line</a></li>
+					<li><a href="game-project.html">Game Project</a></li>
+					<li><a href="crochet-project.html">Crochet Projects</a></li>
+					<li><a href="about.html">About Me</a></li>
+				</ul>
+			</nav>
+
+			<div id="main">
+				<div class="inner">
+
+					<section class="project-hero">
+						<h1>Eyeglasses Production Line</h1>
+						<p>
+							A Python-based manufacturing simulation that models eyeglasses production using
+							component stations, quality control, HMI monitoring, InfluxDB, Docker, and Grafana.
+						</p>
+					</section>
+
+					<section>
+						<h2>Project Highlights</h2>
+
+						<div class="highlight-grid">
+							<div class="highlight-card">
+								<h3>Product</h3>
+								<p>Eyeglasses built from frame, left lens, right lens, and temples.</p>
+							</div>
+
+							<div class="highlight-card">
+								<h3>HMI</h3>
+								<p>A Tkinter interface with Start/Stop controls and live counters.</p>
+							</div>
+
+							<div class="highlight-card">
+								<h3>Monitoring</h3>
+								<p>Production and rejection data stored in InfluxDB and shown in Grafana.</p>
+							</div>
+
+							<div class="highlight-card">
+								<h3>Quality Control</h3>
+								<p>Defective components are detected, rejected, and logged.</p>
+							</div>
+						</div>
+					</section>
+
+					<section class="project-row">
+						<div class="project-image">
+							<img src="images/HMI.png" alt="Eyeglasses HMI dashboard screenshot">
+						</div>
+
+						<div class="project-text">
+							<h2>HMI Dashboard</h2>
+							<p>
+								The Human-Machine Interface was developed using Tkinter. It includes Start and Stop
+								controls, live production counters, a visual production pipeline, and a rejection log
+								that displays defective components and the reason for rejection.
+							</p>
+						</div>
+					</section>
+
+					<section class="project-row reverse">
+						<div class="project-image">
+							<img src="images/gr-inf.png" alt="Grafana and InfluxDB dashboard screenshot">
+						</div>
+
+						<div class="project-text">
+							<h2>InfluxDB and Grafana Monitoring</h2>
+							<p>
+								A producer script sends production data to InfluxDB, including produced eyeglasses,
+								rejected parts, and machine state. Grafana reads this time-series data and displays it
+								in a live monitoring dashboard.
+							</p>
+						</div>
+					</section>
+
+					<section class="project-row">
+						<div class="project-image">
+							<img src="images/eyeglasses_production_line.gif" alt="Eyeglasses production line animation">
+						</div>
+
+						<div class="project-text">
+							<h2>Production Line Animation</h2>
+							<p>
+								The project also includes an animated visualization of the production process. It shows
+								components moving through maker stations, quality control, bins, assembly, final
+								inspection, packaging, and shipping.
+							</p>
+						</div>
+					</section>
+
+					<section class="tech-box">
+						<h2>Technologies Used</h2>
+						<ul>
+							<li>Python</li>
+							<li>Object-Oriented Programming</li>
+							<li>Tkinter</li>
+							<li>Matplotlib</li>
+							<li>Docker</li>
+							<li>InfluxDB</li>
+							<li>Grafana</li>
+							<li>GitHub</li>
+						</ul>
+					</section>
+
+					<section class="tech-box">
+						<h2>What I Learned</h2>
+						<p>
+							Through this project, I learned how to design a production-line simulation using Python,
+							connect live production data to a database, and visualize the data using Grafana. I also
+							gained experience working with Docker containers, dashboard monitoring, and version control.
+						</p>
+					</section>
+
+				</div>
+			</div>
+
+			<footer id="footer">
+				<div class="inner">
+					<ul class="copyright">
+						<li>&copy; Sara Derbas. All rights reserved.</li>
+						<li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+					</ul>
+				</div>
+			</footer>
+
+		</div>
+
+		<script src="assets/js/jquery.min.js"></script>
+		<script src="assets/js/browser.min.js"></script>
+		<script src="assets/js/breakpoints.min.js"></script>
+		<script src="assets/js/util.js"></script>
+		<script src="assets/js/main.js"></script>
+
+	</body>
+</html>

@@ -1,0 +1,302 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>Cloudy with a Chance of Durian! | Sara Derbas</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+
+		<style>
+			.project-hero {
+				background: linear-gradient(135deg, #e9fff8 0%, #d9f7ef 50%, #f3fffb 100%);
+				padding: 4.5em 3em;
+				border-radius: 25px;
+				text-align: center;
+				margin-bottom: 4em;
+			}
+
+			.project-hero h1 {
+				margin-bottom: 0.6em;
+			}
+
+			.project-hero p {
+				max-width: 900px;
+				margin: 0 auto;
+			}
+
+			.highlight-grid {
+				display: grid;
+				grid-template-columns: repeat(4, 1fr);
+				gap: 1.5em;
+				margin-bottom: 4em;
+			}
+
+			.highlight-card {
+				background: #f3fffb;
+				border: 1px solid #bfe9dc;
+				border-radius: 16px;
+				padding: 1.5em;
+				min-height: 160px;
+				box-shadow: 0 8px 22px rgba(0,0,0,0.04);
+			}
+
+			.project-row {
+				display: grid;
+				grid-template-columns: 1fr 1fr;
+				gap: 3em;
+				align-items: center;
+				margin: 4em 0;
+				background: #f6fffc;
+				border: 1px solid #bfe9dc;
+				border-radius: 20px;
+				padding: 2em;
+			}
+
+			.project-row.reverse .project-image {
+				order: 2;
+			}
+
+			.project-row.reverse .project-text {
+				order: 1;
+			}
+
+			.project-image img {
+				width: 100%;
+				border-radius: 14px;
+				box-shadow: 0 8px 22px rgba(0,0,0,0.08);
+			}
+
+			.tech-box {
+				background: #f6fffc;
+				border: 1px solid #bfe9dc;
+				border-radius: 18px;
+				padding: 2em;
+				margin-top: 4em;
+			}
+
+			.tech-box ul {
+				columns: 2;
+			}
+
+			@media screen and (max-width: 980px) {
+				.highlight-grid {
+					grid-template-columns: repeat(2, 1fr);
+				}
+
+				.project-row,
+				.project-row.reverse {
+					grid-template-columns: 1fr;
+				}
+
+				.project-row.reverse .project-image,
+				.project-row.reverse .project-text {
+					order: initial;
+				}
+			}
+
+			@keyframes softFadeUp {
+				from {
+					opacity: 0;
+					transform: translateY(25px);
+				}
+				to {
+					opacity: 1;
+					transform: translateY(0);
+				}
+			}
+
+			.project-hero,
+			.about-hero,
+			.project-card,
+			.project-row,
+			.highlight-card,
+			.skill-card,
+			.about-card {
+				animation: softFadeUp 0.8s ease both;
+			}
+
+			.project-card:hover,
+			.skill-card:hover,
+			.highlight-card:hover,
+			.about-card:hover {
+				transform: translateY(-6px);
+				box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+				transition: all 0.3s ease;
+			}
+		</style>
+	</head>
+
+	<body class="is-preload">
+		<div id="wrapper">
+
+			<header id="header">
+				<div class="inner">
+
+					<a href="index.html" class="logo">
+						<span class="symbol"><img src="images/logo.svg" alt="" /></span>
+						<span class="title">Portfolio • Sara Derbas</span>
+					</a>
+
+					<nav>
+						<ul>
+							<li><a href="#menu">Menu</a></li>
+						</ul>
+					</nav>
+
+				</div>
+			</header>
+
+			<nav id="menu">
+				<h2>Menu</h2>
+				<ul>
+					<li><a href="index.html">Home</a></li>
+					<li><a href="production-line.html">Production Line</a></li>
+					<li><a href="game-project.html">Game Project</a></li>
+					<li><a href="crochet-project.html">Crochet Projects</a></li>
+					<li><a href="about.html">About Me</a></li>
+				</ul>
+			</nav>
+
+			<div id="main">
+				<div class="inner">
+
+					<section class="project-hero">
+						<h1>Cloudy with a Chance of Durian!</h1>
+						<p>
+							A 2D arcade-style Python game built with Pygame, where the player catches falling fruit,
+							avoids durians, builds streaks, and survives increasing difficulty.
+						</p>
+					</section>
+
+					<section>
+						<h2>Project Highlights</h2>
+
+						<div class="highlight-grid">
+							<div class="highlight-card">
+								<h3>Genre</h3>
+								<p>Arcade-style fruit catching game with increasing challenge.</p>
+							</div>
+
+							<div class="highlight-card">
+								<h3>Player Goal</h3>
+								<p>Catch fruits, avoid durians, and keep the score growing.</p>
+							</div>
+
+							<div class="highlight-card">
+								<h3>Difficulty</h3>
+								<p>The game becomes harder as score and streak increase.</p>
+							</div>
+
+							<div class="highlight-card">
+								<h3>Feedback</h3>
+								<p>Score, streaks, sounds, and game over messages guide the player.</p>
+							</div>
+						</div>
+					</section>
+
+					<section class="project-row">
+						<div class="project-image">
+							<img src="images/gameplay.png" alt="Gameplay Screenshot">
+						</div>
+
+						<div class="project-text">
+							<h2>Gameplay</h2>
+
+							<p>
+								Players move the basket left and right to catch falling fruits.
+								Each fruit collected increases the score and builds a streak.
+								Durians must be avoided because catching too many results in a loss.
+							</p>
+
+							<p>
+								As the player's streak increases, the basket grows larger,
+								rewarding consistent performance and making it easier to catch fruit.
+							</p>
+						</div>
+					</section>
+
+					<section class="project-row reverse">
+						<div class="project-image">
+							<img src="images/game-over.png" alt="Game Over Screen">
+						</div>
+
+						<div class="project-text">
+							<h2>Game Over System</h2>
+
+							<p>
+								The game ends when the player either misses too many fruits
+								or catches too many durians.
+							</p>
+
+							<p>
+								A custom game over screen displays the final score and the
+								reason for losing, providing immediate feedback to the player.
+							</p>
+						</div>
+					</section>
+
+					<section class="tech-box">
+						<h2>Features</h2>
+
+						<ul>
+							<li>Built using Python and Pygame</li>
+							<li>Multiple fruit types with custom sprites</li>
+							<li>Durian obstacle system</li>
+							<li>Score tracking and streak system</li>
+							<li>Basket upgrades based on performance</li>
+							<li>Increasing difficulty over time</li>
+							<li>Sound effects and game over screen</li>
+							<li>Custom artwork and assets</li>
+						</ul>
+					</section>
+
+					<section class="tech-box">
+						<h2>Technologies Used</h2>
+
+						<ul>
+							<li>Python</li>
+							<li>Pygame</li>
+							<li>Object-Oriented Programming</li>
+							<li>Game Design Fundamentals</li>
+						</ul>
+					</section>
+
+					<section class="tech-box">
+						<h2>What I Learned</h2>
+
+						<p>
+							Through this project I gained experience with event handling,
+							game loops, collision detection, object-oriented programming,
+							audio integration, difficulty balancing, and user interface design.
+						</p>
+
+						<p>
+							The project also strengthened my problem-solving skills by
+							requiring me to design gameplay mechanics, manage game states,
+							and organize a larger Python program into reusable classes.
+						</p>
+					</section>
+
+				</div>
+			</div>
+
+			<footer id="footer">
+				<div class="inner">
+					<ul class="copyright">
+						<li>&copy; Sara Derbas. All rights reserved.</li>
+						<li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+					</ul>
+				</div>
+			</footer>
+
+		</div>
+
+		<script src="assets/js/jquery.min.js"></script>
+		<script src="assets/js/browser.min.js"></script>
+		<script src="assets/js/breakpoints.min.js"></script>
+		<script src="assets/js/util.js"></script>
+		<script src="assets/js/main.js"></script>
+
+	</body>
+</html>
